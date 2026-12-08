@@ -1,4 +1,4 @@
-# src/ — 기존 subject10_pose_action/src 복사본
+# src/: 기존 subject10_pose_action/src 복사본
 
 `scripts/import_from_subject10.sh` 가 이 폴더를 기존 `src/` 전체로 채운다.
 이 서비스가 직접 import 하는 함수 (8일차 49번 스크립트와 동일한 호출 형태):
